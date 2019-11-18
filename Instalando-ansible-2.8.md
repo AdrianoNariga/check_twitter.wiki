@@ -9,7 +9,8 @@
 #### Ubuntu
 ```shell
 -> add-apt-repository universe -y
--> add-apt-repository "deb http://archive.ubuntu.com/ubuntu $(lsb_release -sc) universe" -y
+-> add-apt-repository -y \
+        "deb http://archive.ubuntu.com/ubuntu $(lsb_release -sc) universe"
 -> apt update
 -> apt install libsasl2-dev libldap2-dev libssl-dev \
          python-dev build-essential python3-venv \
